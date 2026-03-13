@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Battle - Steve Bazan</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="test.css">
+</head>
+<body>
+    <canvas id="stars-canvas"></canvas>
+    <div id="overlay-animation" class="hidden"></div>
+
+    <header>
+        <nav>
+            <div class="nav-logo">⚡ ENGLISH BATTLE</div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active" onclick="navClick(event,'home')"></a></li>
+                <li><a href="index.html">home</a></li>
+                <li><a href="test.html">test</a></li>
+                <li><a href="3.html.html">multiple TEST</a></li> 
+                
+            </ul>
+        </nav>
+    </header>
+
+    <main id="home">
+        <section id="setup-section">
+            <div class="cyber-panel">
+                <h1 class="glitch">SYSTEM LOGIN</h1>
+                <div class="input-terminal">
+                    <input type="text" id="player-input" placeholder="IDENTIFY PLAYER_">
+                    <button class="btn-scan" onclick="addPlayer()">SCAN</button>
+                </div>
+                <div id="player-list" class="chip-container"></div>
+                <button id="start-btn" class="btn-launch" onclick="launchTest()" disabled>INITIALIZE BATTLE (30 PTS)</button>
+            </div>
+        </section>
+
+        <section id="game-section" class="hidden">
+            <div class="battle-arena">
+                <div class="fighter" id="f-p1">
+                    <div class="fighter-header">
+                        <h2 id="name-p1">P1</h2>
+                        <div class="hp-bar"><div id="bar-p1" class="hp-fill"></div></div>
+                        <div class="score-tag">SCORE: <span id="score-p1">0</span>/30</div>
+                    </div>
+                    <div class="question-terminal">
+                        <span id="cat-p1" class="badge">CATEGORY</span>
+                        <p id="q-p1">Ready?</p>
+                        <div id="opts-p1" class="options-stack"></div>
+                    </div>
+                </div>
+
+                <div class="fighter" id="f-p2">
+                    <div class="fighter-header">
+                        <h2 id="name-p2">P2</h2>
+                        <div class="hp-bar"><div id="bar-p2" class="hp-fill"></div></div>
+                        <div class="score-tag">SCORE: <span id="score-p2">0</span>/30</div>
+                    </div>
+                    <div class="question-terminal">
+                        <span id="cat-p2" class="badge">CATEGORY</span>
+                        <p id="q-p2">Ready?</p>
+                        <div id="opts-p2" class="options-stack"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="results-section" class="hidden">
+            <div class="cyber-panel" id="final-report"></div>
+        </section>
+    </main>
+
+    <script src="test.js"></script>
+</body>
+</html>

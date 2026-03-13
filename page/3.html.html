@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passive Voice Master Quiz</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="3.css.css" />
+</head>
+<body>
+
+  <!-- ── BACKGROUND STARS ── -->
+  <div class="stars" id="stars"></div>
+
+  <!-- ── OVERLAYS ── -->
+  <div id="celebration"></div>
+  <div id="lose-anim" style="display:none;align-items:center;justify-content:center;">
+    <div class="lose-text">😵</div>
+  </div>
+
+  <!-- ── MASCOT ── -->
+  <div id="mascot">
+    <div class="mascot-body">🦉</div>
+    <div class="mascot-bubble" id="mascotBubble">Click me for tips! 🎓</div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════════ -->
+  <div class="container">
+
+    <!-- HEADER -->
+    <div class="header">
+      <div class="identity-bar">
+        <div class="identity-item">
+          <span class="identity-label">👨‍🎓 Student</span>
+          <span class="identity-name">Steve Jeffry LINARES BAZAN</span>
+        </div>
+        <div class="identity-divider"></div>
+        <div class="identity-item">
+          <span class="identity-label">👨‍🏫 Teacher</span>
+          <span class="identity-name">Benoit MARTINEZ</span>
+        </div>
+      </div>
+      <h1>🎯 Passive Voice Master</h1>
+      <div class="subtitle">Test your knowledge — conquer the passive voice!</div>
+    </div>
+
+    <!-- QUICK RULE -->
+    <div class="rule-box">
+      <strong>📌 Quick Rule:</strong>
+      Passive Voice = <strong>Subject + to be (conjugated) + Past Participle</strong><br />
+      Examples: "The cake <em>is eaten</em>." / "The book <em>was written</em>." / "They <em>are being watched</em>."
+    </div>
+
+    <!-- SCORE BAR -->
+    <div class="score-bar">
+      <div class="score-item">
+        <div class="score-value" id="currentScore">0</div>
+        <div class="score-label">Points</div>
+      </div>
+      <div class="progress-wrap">
+        <div id="progressText" style="font-size:0.8rem;color:var(--muted);margin-bottom:5px;text-align:center;">Progress</div>
+        <div class="progress-bar">
+          <div class="progress-fill" id="progressFill" style="width:0%"></div>
+        </div>
+      </div>
+      <div class="score-item">
+        <div class="score-value" id="totalQs">20</div>
+        <div class="score-label">Total</div>
+      </div>
+    </div>
+
+    <!-- ════════════════ QUIZ SCREEN ════════════════ -->
+    <div id="quiz-screen">
+
+      <!-- SECTION 1 · Multiple Choice -->
+      <div class="section-title">
+        <div class="section-badge">1</div>
+        Multiple Choice
+      </div>
+      <div id="mcq-container"></div>
+
+      <hr class="section-divider" />
+
+      <!-- SECTION 2 · Fill-in-the-Blank -->
+      <div class="section-title">
+        <div class="section-badge">2</div>
+        Complete the Sentence
+      </div>
+      <div id="fill-container"></div>
+
+      <hr class="section-divider" />
+
+      <!-- SECTION 3 · Matching Puzzle -->
+      <div class="section-title">
+        <div class="section-badge">3</div>
+        🧩 Matching Puzzle (FR ↔ EN)
+      </div>
+      <p style="color:var(--muted);margin-bottom:20px;font-size:0.95rem;">
+        Click a French phrase, then click its English passive voice equivalent to match them!
+      </p>
+
+      <div class="question-card" id="puzzle-card">
+        <div class="puzzle-grid">
+          <div>
+            <div class="puzzle-col"><h3>🇫🇷 French</h3></div>
+            <div id="french-col"></div>
+          </div>
+          <div>
+            <div class="puzzle-col"><h3>🇬🇧 English (Passive)</h3></div>
+            <div id="english-col"></div>
+          </div>
+        </div>
+        <div id="puzzle-feedback"></div>
+      </div>
+
+      <button class="submit-btn" onclick="submitAll()">✨ Submit &amp; Get My Score!</button>
+
+    </div><!-- /#quiz-screen -->
+
+    <!-- ════════════════ RESULTS SCREEN ════════════════ -->
+    <div id="results-screen">
+      <div class="result-title"   id="resultTitle"></div>
+      <div class="score-circle"   id="scoreCircle">
+        <div class="big-score"    id="bigScore"></div>
+        <div class="total"        id="scoreFraction"></div>
+      </div>
+      <div class="appreciation"   id="appreciationText"></div>
+      <div class="comment"        id="commentText"></div>
+      <div class="improvement-tips" id="tipsBox"></div>
+      <div class="errors-list"    id="errorsBox"></div>
+      <button class="retry-btn" onclick="retryQuiz()">🔄 Try Again!</button>
+    </div>
+
+  </div><!-- /.container -->
+
+  <script src="3.js.js"></script>
+</body>
+</html>
